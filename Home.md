@@ -1,3 +1,7 @@
 Welcome to the `archtorify` wiki!
 
-**WORK IN PROGRESS**
+* [Introduction](https://github.com/brainfucksec/archtorify/wiki/Introduction)
+* [Installation](https://github.com/brainfucksec/archtorify/wiki/Installation)
+* [Security](https://github.com/brainfucksec/archtorify/wiki/Security)
+* [Usage](https://github.com/brainfucksec/archtorify/wiki/Usage)
+
