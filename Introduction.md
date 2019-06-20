@@ -2,7 +2,8 @@
 
 if you don't know the Tor Network and the Tor Project (but even if you know them), I suggest you read the information from here:
 
-Tor Anonimity Network [Wikipedia](https://en.wikipedia.org/wiki/Tor_%28anonymity_network%29)
+Tor Anonimity Network on [Wikipedia](https://en.wikipedia.org/wiki/Tor_%28anonymity_network%29)
+
 Tor Project [Website](https://www.torproject.org/)
 
 ## What is Transparent Proxy through Tor?
