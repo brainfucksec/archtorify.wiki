@@ -43,7 +43,7 @@ Next you need to identify the Tor guard IP, you can use `ss`, `netstat` or `GETI
 
 Example with `ss`:
 ```bash
-ss -ntp | grep $(cat /var/run/tor/tor.pid)
+ss -ntp | grep "$(cat /var/run/tor/tor.pid)"
 ```
 
 With the interface and guard IP at hand, we can now use `tcpdump` to check for possible non-tor leaks. Replace IP.TO.TOR.GUARD with the IP you got from the `ss` output.
@@ -53,3 +53,4 @@ tcpdump -n -f -p -i enp0s3 not arp and not host IP.TO.TOR.GUARD
 
 You are not supposed to see any output other than the first two header lines. You can remove `and not host IP` to see how it would look like otherwise.
 
+Source: https://trac.torproject.org/projects/tor/wiki/doc/TransparentProxy#Checkingforleaks

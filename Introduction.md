@@ -1,3 +1,10 @@
+## What is Tor?
+
+if you don't know the Tor Network and the Tor Project (but even if you know them), I suggest you read the information from here:
+
+Tor Anonimity Network [Wikipedia](https://en.wikipedia.org/wiki/Tor_%28anonymity_network%29)
+Tor Project [Website](https://www.torproject.org/)
+
 ## What is Transparent Proxy through Tor?
 
 Transparent proxy is an intermediary system that sit between a user and a content provider. When a user makes a request to a web server, the transparent proxy intercepts the request to perform various actions including caching, redirection and authentication.
