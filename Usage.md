@@ -1,7 +1,17 @@
-Please, before starting archtorify make sure you have read the wiki section about [Security](https://github.com/brainfucksec/archtorify/wiki/Security).
-The use of archtorify is very simple, the syntax is `archtorify <option>`, you can show the help menu at any time with the `--help` option:
-
 ## Usage
+
+Please, before starting kalitorify make sure you have read the section about [Security](#security).
+
+Using the program is simple, the command-line options follow the [GNU Coding Standards](https://www.gnu.org/prep/standards/html_node/Command_002dLine-Interfaces.html), you can use the short and long options, the commands syntax is:
+
+`<program name> --<option>`
+
+For example, to display the help menù, run command `archtorify` with the `--help` or `-h` option:
+```bash
+archtorify -h
+```
+
+The available commands are listed below:
 
 **archtorify [option]**
 

@@ -1,21 +1,31 @@
 ## Security
 
-**Archtorify is produced independently from the Tor anonimity software and carries no guarantee from the Tor Project about quality, suitability or anything else**, please read these documents to know how to use the Tor network safely:
+### Please read this section carefully before starting archtorify
+
+**archtorify is a bash script to start a transparent proxy through Tor to be used for a safe navigation during communications, searches or other activities with Kali Linux, but does not guarantee 100% anonymity.**
+
+About Transparent Torification, please read [Transparent Proxy Leaks](https://trac.torproject.org/projects/tor/wiki/doc/TransparentProxyLeaks) (mostly Microsoft Windows related) and/or consider an [Isolating Proxy](https://trac.torproject.org/projects/tor/wiki/doc/TorifyHOWTO/IsolatingProxy) as alternative.
+See [Whonix](https://www.whonix.org/) for a complete, ready-made VM based solution (alternatively using multiple physical computers) built around the Isolating Proxy and Transparent Proxy [Anonymizing Middlebox design](https://trac.torproject.org/projects/tor/wiki/doc/TransparentProxy#AnonymizingMiddlebox).
+
+Source: [Tor Project wiki](https://trac.torproject.org/projects/tor/wiki/doc/TransparentProxy#BriefNotes)
+
+**archtorify is produced independently from the Tor anonimity software and carries no guarantee from the Tor Project about quality, suitability or anything else please read these documents to know how to use the Tor network safely:**
 
 [Tor General FAQ](https://www.torproject.org/docs/faq.html.en)
 
 [Whonix Do Not recommendations](https://www.whonix.org/wiki/DoNot)
 
-**Archtorify provides transparent proxy management on Tor but does not provide 100% anonimity**.
-
-From [Arch Linux Wiki](https://wiki.archlinux.org/index.php/Tor) about Transparent Torification: Using iptables to transparently torify a system affords comparatively strong leak protection, but it is not a substitute for virtualized torification applications such as Whonix, or TorVM.
 Applications can still learn your computer's hostname, MAC address, serial number, timezone, etc. and those with root privileges can disable the firewall entirely. In other words, transparent torification with iptables protects against accidental connections and DNS leaks by misconfigured software, it is not sufficient to protect against malware or software with serious security vulnerabilities.
 
-For this, you should change at least the hostname and the MAC address:
+Source: [Arch Linux Wiki](https://wiki.archlinux.org/index.php/Tor)
+
+**Before run archtorify, you should change at least the hostname and the MAC address:**
 
 [Setting the Hostname on Arch Linux](https://wiki.archlinux.org/index.php/Network_configuration#Set_the_hostname)
 
-[Changing MAC Address on Linux](https://wiki.archlinux.org/index.php/MAC_address_spoofing)
+[Changing MAC Address on Arch Linux](https://wiki.archlinux.org/index.php/MAC_address_spoofing)
+
+**Don't start Tor Browser when transparent browsing (archtorify) is active, this to [avoid Tor over Tor Scenarios](https://www.whonix.org/wiki/DoNot#Allow_Tor_over_Tor_Scenarios).**
 
 **Arch Linux is a user-centric distribution, for this, configuration of transparent proxy strongly depends on your network settings**.
 
@@ -24,7 +34,6 @@ Before starting the program make sure you have read the Arch Linux wiki pages [a
 ### Checking for leaks:
 
 After starting archtorify you can use [tcpdump](https://www.tcpdump.org/) to check if there are any internet activity other the Tor:
-
 
 First, get your network interface:
 ```bash
