@@ -1,6 +1,6 @@
 ## Usage
 
-Please, before starting kalitorify make sure you have read the section about [Security](#security).
+Please, before starting archtorify make sure you have read the section about [Security](#security).
 
 Using the program is simple, the command-line options follow the [GNU Coding Standards](https://www.gnu.org/prep/standards/html_node/Command_002dLine-Interfaces.html), you can use the short and long options, the commands syntax is:
 
