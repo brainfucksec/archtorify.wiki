@@ -1,5 +1,3 @@
-# Security
-
 ## Please read this section carefully before starting archtorify
 
 

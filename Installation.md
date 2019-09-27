@@ -1,6 +1,3 @@
-# Installation
-
-
 ## Install dependencies:
 ```bash
 sudo pacman -Syu
