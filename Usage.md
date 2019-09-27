@@ -1,4 +1,4 @@
-## Usage
+## How to run archtorify
 
 Please, before starting archtorify make sure you have read the section about [Security](#security).
 
