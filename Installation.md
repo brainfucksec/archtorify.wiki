@@ -16,6 +16,4 @@ git clone https://github.com/brainfucksec/archtorify
 cd archtorify/
 
 sudo make install
-
-sudo reboot
 ```
