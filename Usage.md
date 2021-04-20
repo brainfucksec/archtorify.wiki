@@ -2,33 +2,26 @@
 
 **Before starting archtorify:**
 
-1 - Make sure you have read the section about [Security](#security).
+1 - Make sure you have read the [Security](#security) section.
 
 2 - Disable your firewall or other applications related to DNS or proxy configurations.
 
 3 - Make a backup of the iptables rules if they are present, see: [iptables](https://wiki.archlinux.org/index.php/Iptables)
 
-Using the program is simple, the command-line options follow the [GNU Coding Standards](https://www.gnu.org/prep/standards/html_node/Command_002dLine-Interfaces.html), you can use the short and long options, the commands syntax is:
 
-`archtorify --[option]`
+### Commands
 
-or
-
-`archtorify -[option]`
-
-For example, to display the help menù, run command `archtorify` with the `--help` or `-h` option:
+**Start transparent proxy through Tor:**
 ```bash
-archtorify -h
+archtorify --tor
 ```
 
-To start the transparent proxy through Tor, use the option `--tor` or `-t`:
+**Return to clearnet:**
 ```bash
-archtorify -t
+archtorify --clearnet
 ```
 
-The available commands are listed below:
-
-### Options:
+### Commands list
 
 **-h, --help**
 
@@ -48,8 +41,8 @@ The available commands are listed below:
 
 **-i, --ipinfo**
 
-    show public IP
+    show public IP address
 
 **-r, --restart**
 
-    restart tor service and change IP
+    restart tor service and change IP address
