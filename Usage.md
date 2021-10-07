@@ -46,3 +46,9 @@ archtorify --clearnet
 **-r, --restart**
 
     restart tor service and change IP address
+
+**-b, --banner**
+    show program banner
+
+**-v, --version**
+    display program version and exit
