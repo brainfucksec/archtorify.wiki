@@ -52,4 +52,5 @@ archtorify --clearnet
     show program banner
 
 **-v, --version**
+
     display program version and exit
