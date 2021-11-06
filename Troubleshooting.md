@@ -37,8 +37,6 @@ If you cannot connect to Internet after archtorify has stopped, try restarting t
 systemctl restart iptables.service
 ```
 
-If you have iptables rules set up before archtorify starts, make a backup of these rules, see: [iptables: Configuration and usage](https://wiki.archlinux.org/title/Iptables#Configuration_and_usage)
-
 ## Restore system files
 
 archtorify to run edits the following files:
@@ -50,7 +48,7 @@ archtorify to run edits the following files:
 /usr/lib/systemd/system/tor.service
 ```
 
-For the iptables rules you have to make a backup of your current rules (if you have set them) before starting archtorify, see: [iptables-save / iptables-restore](https://wiki.archlinux.org/title/Iptables#Configuration_and_usage).
+Note: For the iptables rules you have to make a backup of your current rules (if you have set them) before starting archtorify, see: [iptables: Configuration and usage](https://wiki.archlinux.org/title/Iptables#Configuration_and_usage).
 
 While the backups of other files are located in the following directory:
 
