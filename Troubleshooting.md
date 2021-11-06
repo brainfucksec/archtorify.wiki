@@ -31,7 +31,7 @@ If it doesn't work, make sure you don't have your Firewall active or DNS setting
 
 ## Cannot connect to Internet after stop archtorify
 
-If you can't conect to Internet after archtorify has stopped, try restarting the iptables service:
+If you cannot connect to Internet after archtorify has stopped, try restarting the iptables service:
 
 ```term
 systemctl restart iptables.service
