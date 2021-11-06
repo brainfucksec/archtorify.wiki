@@ -1,4 +1,4 @@
-## What is Tor?
+## About Tor
 
 if you don't know the Tor Network and the Tor Project (but even if you know them), I suggest you read the information from here:
 
@@ -14,4 +14,4 @@ Transparent proxy is an intermediary system that sit between a user and a conten
 
 Transparent proxy via Tor means that every network application will make its TCP connections through Tor; no application will be able to reveal your IP address by connecting directly.
 
-For more information about the Transparent Proxy through Tor please read the [Tor project wiki](https://trac.torproject.org/projects/tor/wiki/doc/TransparentProxy)
+For more information about the Transparent Proxy through Tor please read the [Tor project wiki](https://gitlab.torproject.org/legacy/trac/-/wikis/doc/TransparentProxy)
