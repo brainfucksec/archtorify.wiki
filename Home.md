@@ -4,4 +4,5 @@ Welcome to the `archtorify` wiki!
 - **[Installation](https://github.com/brainfucksec/archtorify/wiki/Installation)**
 - **[Security](https://github.com/brainfucksec/archtorify/wiki/Security)**
 - **[Usage](https://github.com/brainfucksec/archtorify/wiki/Usage)**
+- **[Troubleshooting](https://github.com/brainfucksec/archtorify/wiki/Trobleshooting)**
 
