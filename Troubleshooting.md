@@ -51,7 +51,6 @@ iptables -L
 
 Remember that you must disable the current firewall / iptables rules before starting archtorify, probably the problem is related to your previous DNS settings, DHCP or others network services. See: [ArchWiki: Network Configuration](https://wiki.archlinux.org/title/Network_configuration)
 
-
 **Restart network service:**
 
 ```term

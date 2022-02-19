@@ -12,12 +12,12 @@
 ### Commands
 
 **Start transparent proxy through Tor:**
-```bash
+```term
 archtorify --tor
 ```
 
 **Return to clearnet:**
-```bash
+```term
 archtorify --clearnet
 ```
 

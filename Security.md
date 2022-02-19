@@ -1,6 +1,7 @@
 ## Please read this section carefully before starting archtorify
 
-**archtorify is produced independently from the Tor anonimity software and carries no guarantee from the Tor Project about quality, suitability or anything else please read these documents to know how to use the Tor network safely:**
+**archtorify is produced independently from the Tor anonimity software and carries no guarantee from the Tor Project about quality, suitability or anything else.
+Please read these documents to know how to use the Tor network safely:**
 
 [Tor Project FAQ](https://support.torproject.org/faq/)
 
@@ -9,7 +10,7 @@
 **archtorify is a bash script to start a transparent proxy through Tor to be used for a safe navigation during communications, searches or other activities with Arch Linux, but does not guarantee 100% anonymity.**
 
 About Transparent Torification, please read [Transparent Proxy Leaks](https://gitlab.torproject.org/legacy/trac/-/wikis/doc/TransparentProxyLeaks) (mostly Microsoft Windows related) and/or consider an [Isolating Proxy](https://gitlab.torproject.org/legacy/trac/-/wikis/doc/TorifyHOWTO/IsolatingProxy)) as alternative.
-See [Whonix](https://www.whonix.org/) for a complete, ready-made VM based solution (alternatively using multiple physical computers) built around the Isolating Proxy and Transparent Proxy [Anonymizing Middlebox design](https://gitlab.torproject.org/legacy/trac/-/wikis/doc/TransparentProxy#AnonymizingMiddlebox).
+See [Whonix](https://www.whonix.org/) for a complete, ready-made VM based solution (alternatively using multiple physical computers) built around the Isolating Proxy and Transparent Proxy [Anonymizing Middlebox design](https://gitlab.torproject.org/legacy/trac/-/wikis/doc/TransparentProxy#anonymizing-middlebox).
 
 See: [Transparent Proxy: Brief Notes](https://gitlab.torproject.org/legacy/trac/-/wikis/doc/TransparentProxy#brief-notes)
 
@@ -48,13 +49,13 @@ Before starting the program make sure you have read the Arch Linux wiki pages [a
 After starting archtorify you can use [tcpdump](https://www.tcpdump.org/) to check if there are any internet activity other the Tor:
 
 First, get your network interface:
-```bash
+```term
 ip -o addr
 ```
 
 or
 
-```bash
+```term
 tcpdump -D
 ```
 
@@ -63,12 +64,12 @@ We'll assume its `enp0s3`.
 Next you need to identify the Tor guard IP, you can use `ss`, `netstat` or `GETINFO entry-guards` through the tor controller to identify the guard IP.
 
 Example with `ss`:
-```bash
+```term
 ss -ntp | grep "$(cat /var/run/tor/tor.pid)"
 ```
 
 With the interface and guard IP at hand, we can now use `tcpdump` to check for possible non-tor leaks. Replace IP.TO.TOR.GUARD with the IP you got from the `ss` output.
-```bash
+```term
 tcpdump -n -f -p -i enp0s3 not arp and not host IP.TO.TOR.GUARD
 ```
 
