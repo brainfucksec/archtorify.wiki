@@ -1,4 +1,4 @@
-## Please read this section carefully before starting archtorify
+# Please read this section carefully before starting archtorify
 
 **archtorify is produced independently from the Tor anonimity software and carries no guarantee from the Tor Project about quality, suitability or anything else.
 Please read these documents to know how to use the Tor network safely:**
@@ -14,13 +14,11 @@ See [Whonix](https://www.whonix.org/) for a complete, ready-made VM based soluti
 
 See: [Transparent Proxy: Brief Notes](https://gitlab.torproject.org/legacy/trac/-/wikis/doc/TransparentProxy#brief-notes)
 
----
-
-### Hostname and MAC Address security risks
+## Hostname and MAC Address security risks
 
 Applications can still learn your computer's hostname, MAC address, serial number, timezone, etc. and those with root privileges can disable the firewall entirely. In other words, transparent torification with iptables protects against accidental connections and DNS leaks by misconfigured software, it is not sufficient to protect against malware or software with serious security vulnerabilities.
 
-Source: https://wiki.archlinux.org/index.php/Tor
+See: [ArchWiki: Tor - Transparent Torification](https://wiki.archlinux.org/title/Tor#Transparent_Torification)
 
 **Before run archtorify, you should change at least the hostname and the MAC address:**
 
@@ -28,23 +26,17 @@ Source: https://wiki.archlinux.org/index.php/Tor
 
 [Changing MAC Address on Arch Linux](https://wiki.archlinux.org/index.php/MAC_address_spoofing)
 
----
-
-### Transparent Proxy with archtorify and Tor Browser
+## Transparent Proxy with archtorify and Tor Browser
 
 **Don't start Tor Browser when transparent browsing (archtorify) is active, this to** [avoid Tor over Tor Scenarios](https://www.whonix.org/wiki/DoNot#Allow_Tor_over_Tor_Scenarios).
 
----
-
-### Check your Network settings
+## Check your Network settings
 
 **Arch Linux is a user-centric distribution, for this, configuration of transparent proxy strongly depends on your network settings**.
 
 Before starting the program make sure you have read the Arch Linux wiki pages [about Tor](https://wiki.archlinux.org/index.php/Tor) and [network configuration](https://wiki.archlinux.org/index.php/Network_configuration)
 
----
-
-### Checking for leaks:
+## Checking for leaks
 
 After starting archtorify you can use [tcpdump](https://www.tcpdump.org/) to check if there are any internet activity other the Tor:
 
