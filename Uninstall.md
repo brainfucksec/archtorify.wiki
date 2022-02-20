@@ -1,5 +1,11 @@
 For uninstall archtorify see the instructions related to the installation method that you used.
 
+If you have installed the AUR package, remove archtorify with `pacman`:
+
+```term
+sudo pacman -Rsn archtorify-git
+```
+
 If you have installed archtorify from git package (or release package) use `make uninstall` command inside the program git folder:
 
 ```term
@@ -15,10 +21,4 @@ sudo rm -rf /usr/bin/archtorify \
 /usr/share/archtorify \
 /usr/share/licenses/archtorify \
 /usr/share/doc/archtorify
-```
-
-If you have installed the AUR package, remove archtorify with `pacman`:
-
-```term
-sudo pacman -Rsn archtorify-git
 ```
