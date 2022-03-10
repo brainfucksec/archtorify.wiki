@@ -12,13 +12,13 @@ AUR: [`archtorify-git`](https://aur.archlinux.org/packages/archtorify-git)
 
 ## Manual installation:
 
-Download with `git`:
+**Download with `git`:**
 
 ```term
 git clone https://github.com/brainfucksec/archtorify
 ```
 
-Install with make command:
+**Install with make command:**
 
 ```term
 cd archtorify/
