@@ -18,8 +18,6 @@ Download with `git`:
 git clone https://github.com/brainfucksec/archtorify
 ```
 
-Alternatively you can download [release package](https://github.com/brainfucksec/archtorify/tags) (package of the latest git version).
-
 Install with make command:
 
 ```term
