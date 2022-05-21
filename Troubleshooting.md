@@ -78,12 +78,12 @@ archtorify at run edits the following files:
 
 Before editing them, a backup is made in the following directory:
 
-`/usr/share/archtorify/backups`
+`/var/lib/archtorify/backups`
 
 If at the end of the program you encounter problems, check if the files are the default ones, otherwise restore them from backups:
 
 ```bash
-/usr/share/archtorify/backups/
+/var/lib/archtorify/backups/
 ├── resolv.conf.backup
 ├── torrc.backup
 └── tor.service.backup

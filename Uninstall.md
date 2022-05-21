@@ -17,8 +17,9 @@ sudo make uninstall
 Note: If you have deleted the git folder after installation, you can remove the program manually:
 
 ```term
-sudo rm -rf /usr/bin/archtorify \
+sudo rm -ri /usr/bin/archtorify \
 /usr/share/archtorify \
 /usr/share/licenses/archtorify \
-/usr/share/doc/archtorify
+/usr/share/doc/archtorify \
+/var/lib/archtorify
 ```

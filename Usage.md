@@ -8,7 +8,6 @@
 
 3 - Make a backup of the iptables rules if they are present, see: [iptables](https://wiki.archlinux.org/index.php/Iptables)
 
-
 ## Commands
 
 **Start transparent proxy through Tor:**
